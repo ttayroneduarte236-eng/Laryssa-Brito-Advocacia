@@ -1,0 +1,9 @@
+SITE DRA. LARYSSA BRITO
+
+Como publicar:
+1. Extraia o ZIP.
+2. Envie TODO o conteudo da pasta (index.html e a pasta images) para a pasta publica da hospedagem (public_html ou www).
+3. O index.html precisa ficar na raiz do dominio.
+
+Para trocar fotos, substitua os arquivos da pasta images mantendo os mesmos nomes.
+Telefone e horarios ficam no index.html (procure por 98820-0648 e 08:30).
